@@ -1,1 +1,16 @@
-# dev-troubleshooting
+# 🛠️ Dev Troubleshooting Log
+
+이 레포는 개발하면서 겪은 각종 오류, 시행착오, 환경 설정 문제를 정리한 기록용 공간입니다.  
+Flask, Streamlit, MySQL, Git 등에서 발생한 문제의 원인과 해결 방법을 직접 정리합니다.
+
+## 📚 목적
+- 문제 해결 과정 복기
+- 비슷한 오류 재발 방지
+- 환경 설정 노트 정리
+
+## 🧩 카테고리
+- `mysql/`: DB 연결 및 권한 문제
+- `flask/`: 서버 실행, 포트, 디버깅 이슈
+- `streamlit/`: 페이지 렌더링, 세션, 데이터 로드 오류
+- `python/`: 모듈 설치 및 버전 호환 문제
+- `git/`: 브랜치 충돌, push/pull 오류
